@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Propose Day 💖</title>
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: 'Comic Sans MS', cursive;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            margin-top: 60px;
+        }
+
+        .panda {
+            font-size: 120px;
+        }
+
+        h1 {
+            color: #ff4d88;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 12px 30px;
+            margin: 10px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            position: relative;
+        }
+
+        #yes {
+            background-color: #ff66b2;
+            color: white;
+        }
+
+        #no {
+            background-color: #cccccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="panda"> <video width="320" height="320" autoplay loop muted playsinline>
+  <source src="panda2.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video></div>
+        <h1>I Love You 💕</h1>
+        <p>Will you be mine forever?</p>
+
+        <div class="buttons">
+            <button id="yes" onclick="yesClick()">YES 💖</button>
+            <button id="no" onmouseover="moveNo()">NO 😜</button>
+        </div>
+    </div>
+
+    <script>
+        function yesClick() {
+            window.location.href = "yes.html";
+        }
+
+        function moveNo() {
+            const noBtn = document.getElementById("no");
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 50);
+            noBtn.style.position = "absolute";
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
